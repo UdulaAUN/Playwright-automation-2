@@ -1,4 +1,5 @@
-# Gi
+# Github repo link
+https://github.com/UdulaAUN/Playwright-automation-2.git
 
 
 
